@@ -1,9 +1,7 @@
 # rawcut.gg
 
-The built rawcut.gg web app (login gate + phone and desktop studio layouts), served by GitHub Pages:
+The built rawcut.gg web app (phone and desktop layouts), served by GitHub Pages:
 https://kiltrokills.github.io/any-video-ai-2/
 
-- Opens on the standalone rawcut.gg login page (Continue with Google, Apple, or email, or **Continue without login** to enter the studio directly).
-- Skip directly to the studio with `#studio` or `?app=1`; click the top-left `rawcut.gg` wordmark inside the studio to return to login.
-- Below 1024 px wide the studio shows the phone layout; add `?view=mobile&app=1` on a desktop screen to see it in a phone frame.
-- Generation is simulated in the browser; uploads, tokens and creations are kept in this browser only.
+Below 1024 px wide it shows the phone layout; add `?view=mobile` on a desktop screen to see it in a phone frame.
+Generation is simulated in the browser; uploads, tokens and creations are kept in this browser only.
